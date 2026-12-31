@@ -1,0 +1,33 @@
+﻿연도,분야,우선순위,링크,제목,기존 기여,비교할 차이
+2019,제어,기초,https://arxiv.org/abs/1912.00260,Transferable Force-Torque Dynamics Model for Peg-in-hole Task,여러 자세에서 얻은 힘·토크로 삽입 동역학을 학습한다.,과거 힘만 넣은 모델과 명령을 추가한 모델을 비교한다.
+2021,제어,높음,https://www.honda-ri.de/pubs/pdf/4804.pdf,Towards an Online Framework for Changing-Contact Robot Manipulation Tasks,접촉 시점과 접근 속도에 따른 충격력을 예측해 속도를 조절한다.,접촉 전 감속을 기준선으로 두고 첫 접촉 후 추가로 쌓이는 힘을 측정한다.
+2021,제어,높음,https://www.sciencedirect.com/science/article/pii/S2405896321021637,Safety-Critical Control of Systems with Time-Varying Input Delay,시변 입력 지연을 상태 예측기로 보상한 뒤 제어장벽함수를 적용한다.,지연을 상태에 넣는 것만으로 부족하다. 알려진 지연과 범위만 아는 경우를 구분한다.
+2021,제어,기초,https://arxiv.org/abs/2112.08445,Safety-Critical Control with Input Delay in Dynamic Environment,지연 중 환경과 시스템 변화를 예측하고 오차에 대한 강건성을 다룬다.,강성 변화와 전달 지연의 오차를 분리한다.
+2022,제어,기초,https://arxiv.org/abs/2209.12270,Barrier functions enable safety-conscious force-feedback control,힘 피드백과 장벽함수로 상호작용 힘을 제어한다.,단순 임계값 외에 연속적인 힘 제약 제어기를 비교한다.
+2023,제어,핵심,https://arxiv.org/abs/2303.04569,Safe Machine-Learning-supported Model Predictive Force and Motion Control in Robotics,GP로 상태에서 힘·모멘트로의 불확실한 사상을 학습하고 확률 제약 MPC를 구성한다.,시점별 분산과 감속 종료까지 구간 최대값의 초과 확률을 구분한다.
+2023,제어,높음,https://www.sciencedirect.com/science/article/pii/S0921889023000702,Model predictive impedance control with Gaussian processes for human and environment interaction,GP로 외력을 모델링하고 임피던스와 궤적을 계획한다.,같은 임피던스에서 속도만 바꿔도 효과가 남는지 검증한다.
+2023,제어,높음,https://doi.org/10.3390/machines11100955,Modeling the Contact Force in Constrained Human–Robot Collisions,협착 접촉에서 반응 거리와 제동 거리가 힘에 미치는 효과를 모델링한다.,제동 중 힘 증가 자체는 기존 지식이다. 조립 작업에 적용할 때 형상 차이를 검증한다.
+2024,제어,높음,https://arxiv.org/abs/2405.04859,Guarding Force,FC-CBF가 접촉 모델 오차를 추정해 미지 환경에서 힘을 제한한다.,같은 센서·주기에서 비교하고 모델 가정과 실제 입력 제한을 기록한다.
+2025,제어,기초,https://arxiv.org/abs/2504.09188,Compliant Explicit Reference Governor for Contact Friendly Robotic Manipulators,상위 계획기와 하위 제어기 사이에서 접촉 에너지를 제한한다.,중간 계층 자체는 선행된다. 최대 힘과 에너지를 각각 평가한다.
+2025,비동기 실행,핵심,https://arxiv.org/abs/2506.07339,Real-Time Execution of Action Chunking Flow Policies,추론 중 실행될 앞부분을 고정해 다음 행동 묶음을 생성한다.,생성 시 고정한 명령과 하드웨어에서 취소 불가능한 명령의 길이를 따로 기록한다.
+2026,제어,기초,https://arxiv.org/abs/2603.24566,Integral Control Barrier Functions with Input Delay,입력 지연이 있는 비선형계의 상태 및 입력 제약을 예측 피드백과 적분 장벽함수로 다룬다.,구동 한계를 고려한 제어 가능성 분석에 사용한다.
+2026,제어,기초,https://arxiv.org/abs/2605.21138,Safety-Critical Control for Smoothed Implicit Contact Dynamics,완화된 접촉 제약에서 실제 힘의 한계와 필터 오차를 분석한다.,시뮬레이터 적분 간격과 접촉 강성이 최대 힘에 미치는 영향을 측정한다.
+2026,제어,높음,https://arxiv.org/abs/2606.10818,IMPACT · Learning Internal-Model Predictive Control for Forceful Robotic Manipulation,작업 계획과 내부 모델 기반 예측제어를 분리한다.,학습 모델과 제어기의 결합 자체를 독창성으로 주장하지 않는다.
+프로젝트,비동기 실행,높음,https://rcilab.khu.ac.kr/FIRe/,FIRe · Force-Informed Residual Policy,고정된 VLA에 힘 기반 잔차 RL 정책을 붙인다.,고속 반응 계층만으로 충분한지 확인한다.
+공개 원고,비동기 실행,높음,https://openreview.net/pdf/24f5e0045eaddd59aa8e8bd4282a7117fd65d825.pdf#page=3,PACS · Path-Consistent Safety Filtering for Diffusion Policies,생성된 경로를 따라 제동하며 도달 가능 집합으로 안전성을 검토한다.,경로 제동 자체는 선행된다. 접촉 후의 힘과 정지 후 잔류력을 측정한다.
+2026,비동기 실행,핵심,https://arxiv.org/abs/2610.09696,RoboPace · Contact-Aware Time-Optimal Retiming for Action-Chunk Policies,관측→명령과 명령→적용 사이 시간 경과를 반영해 예상 접촉 구간의 속도를 조정한다.,같은 접촉 시점에 강성·큐만 바꿔도 힘 초과 여부를 구별해야 한다.
+2026,비동기 실행,핵심,https://arxiv.org/abs/2610.21686,MAIA · Anticipating Interaction Anomalies in Contact-Rich Manipulation via Multimodal World Models,미래 힘과 이상을 예측하고 후보 행동 묶음을 선택한다. CRIA를 제시했다.,감속·전환 시점별 실제 힘과 성공률로 평가한다. 이상 라벨로 힘 한계를 대체하지 않는다.
+2026,비동기 실행,핵심,https://arxiv.org/abs/2611.26858,Staleness Deadlines for Motion Plans during Onboard Reasoning,이동로봇의 추론 도중 보행자와의 여유를 바탕으로 제동 전환 시한을 계산한다.,최후 전환 시각 자체가 선행된다. 접촉 모드 전환에서 위험이 단조롭게 증가하는지 검증한다.
+2026,비동기 실행,기초,https://arxiv.org/abs/2612.14886,PRESAGE · Predictive RErouting for Safe Action GEneration,생성 중 유도와 실행 중 MPC 필터로 전신 충돌을 피한다.,공간상 분리와 작업을 위한 의도된 접촉을 구분한다.
+2026,비동기 실행,핵심,https://arxiv.org/abs/2612.40531,Constrained Chunking · Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement,누적 비용 평가기로 행동을 수정하고 최대 접촉력을 측정한다.,누적 비용이 비슷한 짧고 큰 힘과 길고 작은 힘을 구분해 비교한다.
+2010,메인,높음,https://dspace.mit.edu/entities/publication/8d50fc89-4fdf-4ad9-bc15-ccef9a362566,Task-Driven Tactile Exploration,작업 성공을 위한 의사결정 관점에서 촉각 탐색을 선택한다.,작업에 필요한 정보만 얻는다는 발상은 오래됐다.
+2017,메인,기초,https://arxiv.org/abs/1705.06243,Learning to Represent Haptic Feedback for Partially-Observable Tasks,부분관측 조작에서 촉각 피드백을 표현하고 계획을 수정한다.,관측 이력 기반 정책을 포함한다.
+2023,메인,기초,https://arxiv.org/abs/2303.02664,A Formal Metareasoning Model of Concurrent Planning and Execution,계획과 실행을 겹칠 때의 이득과 돌이킬 수 없는 행동의 위험을 형식화한다.,연산 도중 실제 물리 시간이 흐르는 점을 명시한다.
+2026,메인,높음,https://arxiv.org/abs/2603.05147,"Act, Think or Abstain",상황에 따라 실행·추론·중단을 결정한다.,선택지를 늘리는 것만으로는 부족하다.
+2026,메인,높음,https://arxiv.org/abs/2607.16123,BayesContact,시각·힘으로 자세 분포를 추정하고 정보 이득에 따라 탐색한다.,정보 이득과 복구 성공 이득을 비교한다.
+2026,메인,기초,https://arxiv.org/abs/2609.22730,BEACON · Belief-Enabled Adaptive CONtrol,숨은 상태에 대한 베이즈 믿음을 모방학습 정책에 제공한다.,명시적 선택기와 믿음 기반 단일 정책을 비교한다.
+2026,메인,핵심,https://arxiv.org/abs/2610.23662,Learning Robot Metareasoning,실행 길이와 계획기의 연산 예산을 SMDP 정책이 결정한다. 접촉 조작을 포함한다.,같은 물리 시간에서 연산과 능동 관측의 순이득을 비교한다.
+2026,메인,높음,https://arxiv.org/abs/2612.13239,PhysGuide · Steering Robotic Actions through Active Physical Perception,상호작용으로 물성을 추정하고 행동을 선택한다. PhysVarBench를 소개한다.,물성 추정과 최종 작업 성공의 가치를 구별한다. 데이터 다운로드는 미확인이다.
+2026,메인,핵심,https://arxiv.org/abs/2612.21396,Beyond Force History,힘과 변위를 함께 인코딩하고 규칙에 따라 짧은 진단 행동을 수행한다.,탐색이 기계적으로 걸림을 푼 효과와 정보를 제공한 효과를 따로 측정한다.
+2026,복구,높음,https://arxiv.org/abs/2607.21227,FORGE-plus · Force-Budgeted Recovery for Contact-Rich Assembly,고정 LLM이 물체별 힘 상한과 실패 복구 동작을 선택하고 하위 제어기가 힘을 제한한다.,힘 제한을 둔 복구는 선행된다. 추가 탐색의 순가치와 재시도 비용을 비교한다.
+2026,복구,기초,https://arxiv.org/abs/2609.23151,Task aware Dynamic Movement Primitives for failure detection and recovery,단계 분류와 힘 이상 검출로 실패를 찾고 나선 탐색으로 복구한다.,고정 탐색과 재시도를 예비 연구의 기본 비교군으로 둔다.

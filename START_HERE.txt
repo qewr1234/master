@@ -1,0 +1,5 @@
+Claude Code에서 압축을 푼 폴더를 열고 아래 요청을 붙여 넣으세요.
+
+CLAUDE.md를 먼저 읽고 docs/contact_review_ko.pdf 및 repro/README.md를 검토해 줘. 6절의 첫 작업을 실행하고 기존 결과와 새 결과를 구분해 줘. 실험이 끝나면 work 아래에 결과 보고서를 작성하고 ChatGPT에게 검토받을 핵심 쟁점 세 가지를 뽑아 줘. 실제 장비 연결이나 외부 공유는 하지 마.
+
+Claude 일반 채팅에서는 CLAUDE.md와 docs의 최신 보고서를 첨부하면 된다. 실행 도구가 없으면 코드와 로그의 정적 검토까지만 요청한다.

@@ -1,0 +1,13 @@
+{
+  "seed": 732,
+  "forward": 120,
+  "drawn": 218,
+  "excluded": 98,
+  "grid": 101,
+  "interior_gt_1e_6": 120,
+  "interior_gt_0_1": 115,
+  "max_gap_N": 1.7990433326364226,
+  "dir_errors": 0,
+  "max_grid_excess_N": 0.0,
+  "max_star_minus_grid_N": 0.00015823345322640847
+}

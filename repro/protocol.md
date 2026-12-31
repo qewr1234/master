@@ -1,0 +1,7 @@
+# Separate replication on insert/insert_plug_3
+
+This protocol was set before retrieving the fourth task's trajectories. The first three tasks are exploratory. This is a local, prospective analysis plan and has not been registered or time-certified by an independent service.
+
+The target population is pi05_joint after labeled interaction onset, with the same valid-anchor selection used by real_check.py. Fit only on human demonstrations from insert/insert_plug_3. No transfer of training examples between tasks. No tuning, no early stopping. Use six 30 Hz future frames. Target is maximum raw three-axis sensor magnitude over valid samples in those frames. Average absolute error within episode, then across episodes.
+
+Primary test of the incremental value of command features: the model trained on peak increments using past command increments (residual_increments in ablate.py) should have lower MAE than the residual model without command features. Report paired bootstrap CI across test episodes, seed 1234 and 5,000 resamples. Call evidence for this directional hypothesis only if the lower end of the two-sided 95% percentile interval of baseline minus new error is positive. Report comparisons with current peak persistence, direct model without commands, direct model with all command features, and residual model with all command features regardless of the primary outcome. These secondary comparisons are descriptive. One task does not prove transfer to a new robot or effects of intervention.

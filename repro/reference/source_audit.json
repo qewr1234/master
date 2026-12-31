@@ -1,0 +1,38 @@
+[
+  {
+    "name": "insert/insert_typec",
+    "folder": "cria",
+    "sources": "0 human / 1 pi05_joint",
+    "episodes": 150,
+    "fps": 30.0,
+    "robot": "franka_fr3",
+    "frames": 85757
+  },
+  {
+    "name": "insert/insert_plug_2",
+    "folder": "insert__insert_plug_2",
+    "sources": "0 human / 1 pi05_joint",
+    "episodes": 150,
+    "fps": 30.0,
+    "robot": "franka_fr3",
+    "frames": 88564
+  },
+  {
+    "name": "press/press_switch1",
+    "folder": "press__press_switch1",
+    "sources": "0 human / 1 pi05_joint",
+    "episodes": 150,
+    "fps": 30.0,
+    "robot": "franka_fr3",
+    "frames": 56890
+  },
+  {
+    "name": "insert/insert_plug_3",
+    "folder": "insert__insert_plug_3",
+    "sources": "0 human / 1 pi05_joint",
+    "episodes": 150,
+    "fps": 30.0,
+    "robot": "franka_fr3",
+    "frames": 93888
+  }
+]
